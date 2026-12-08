@@ -2,7 +2,7 @@
 """BTC Tomorrow: Sharpest Price Call Wins — writes the call to /output/entry.txt."""
 import os
 
-ENTRY = "BTC runs to $49,800 tomorrow as dip-buyers defend the reclaimed $46,500 after the Dec 5 washout to $40,800, and a break above the Dec 7 high at $48,766 opens the $50,000 magnet. The call is dead if BTC breaks below $46,400."
+ENTRY = "BTC runs to $49,800 tomorrow as the Fed's Dec 9 decision lands with a soft 2027 dot plot, unleashing risk appetite after the hike was already priced in, and a break above the Dec 7 high of $48,766 opens the $50,000 magnet. The call is dead if BTC breaks below $46,400."
 
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
